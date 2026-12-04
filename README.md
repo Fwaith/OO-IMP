@@ -1,18 +1,21 @@
 # OO-IMP
 
-Running the examples
+### Running the examples
 
-Additon
-runghc interpreter.hs examples/addition.txt 3 4
 
-Halfing
-runghc interpreter.hs examples/half.txt 7
+#### Additon
+> runghc interpreter.hs examples/addition.txt 3 4
 
-Factorial
-runghc interpreter.hs examples/factorial.txt 5
+#### Halfing
+> runghc interpreter.hs examples/half.txt 7
 
-Fibonacci
-runghc interpreter.hs examples/fib.txt 10
+#### Factorial
+> runghc interpreter.hs examples/factorial.txt 5
 
-Dynamic dispatch
-runghc interpreter.hs examples/dynamic-dispatch.txt
+#### Fibonacci
+> runghc interpreter.hs examples/fib.txt 10
+
+#### In the examples above the numbers can be substituted with any integer within reasonable size
+
+#### Dynamic dispatch
+> runghc interpreter.hs examples/dynamic-dispatch.txt
