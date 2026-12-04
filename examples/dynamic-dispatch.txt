@@ -1,0 +1,14 @@
+class Base {
+  val = 0;
+  method who() { self.val := 1 }
+  method test() { self.who() }
+}
+
+class Sub extends Base {
+  method who() { self.val := 2 }
+}
+
+x0 := new Sub;
+x0.test();
+x1 := x0.val;
+x0 := x1
